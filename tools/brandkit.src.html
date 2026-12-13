@@ -1,7 +1,7 @@
 <title>Fastex Media Brand Kit</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,400&family=Inter:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,400&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@700&family=DM+Mono:wght@400;500&display=swap">
 <style>
 /* Layout: a small website. Sticky header with six pages; each page has a hero, a tab bar,
    and content blocks with a label column on the left and the content on the right. */
@@ -14,6 +14,7 @@
   --font-serif:"Newsreader","Newsreader Fallback",Georgia,"Times New Roman",serif;
   --font-sans:"Inter","Inter Fallback",system-ui,-apple-system,"Segoe UI",sans-serif;
   --f-display:var(--font-serif);
+  --f-mkt:"Space Grotesk","Space Grotesk Fallback",system-ui,-apple-system,"Segoe UI",sans-serif; /* marketing creatives only */
   --f-body:var(--font-sans);
   --fs-display:clamp(2.75rem,7.5vw,6.75rem); --fs-h2:clamp(2rem,3.6vw,3.24rem); --fs-h3:1.6rem; --fs-lead:1.35rem; --fs-stat:clamp(2.2rem,3.2vw,2.88rem);
   --fs-body:1.125rem; --fs-eyebrow:.8rem; --fs-button:.93rem;
@@ -306,6 +307,7 @@ select{font:500 .86rem var(--f-body);padding:8px 10px;border-radius:10px;border:
 @media (max-width:760px){.specimen{grid-template-columns:1fr}}
 .spec{border:1px solid var(--line);border-radius:18px;padding:22px;background:var(--raised);min-width:0;display:flex;flex-direction:column;gap:12px}
 .spec .big{font-size:clamp(3.6rem,8vw,5.6rem);line-height:.9;letter-spacing:-.04em}
+.mk-sg{font-family:var(--f-mkt);font-weight:700;letter-spacing:-.025em}
 .spec .alpha{font-size:1rem;color:var(--slate);overflow-wrap:anywhere;line-height:1.5}
 .scale-row{display:grid;grid-template-columns:130px minmax(0,1fr);gap:16px;align-items:baseline;padding:12px 0;border-bottom:1px solid var(--line)}
 .scale-row:first-child{padding-top:0}
@@ -335,12 +337,12 @@ select{font:500 .86rem var(--f-body);padding:8px 10px;border-radius:10px;border:
 .mock figcaption{font-size:.8rem;color:var(--slate)}
 .mock figcaption b{color:var(--ink);font-weight:600;display:block;font-size:.86rem}
 .mock,.ad-li{container-type:inline-size}
-.art{position:relative;overflow:hidden;border-radius:12px;font-family:var(--f-display);box-shadow:0 1px 0 var(--line),0 12px 30px -18px rgba(0,0,0,.45);max-width:100%}
+.art{position:relative;overflow:hidden;border-radius:12px;font-family:var(--f-mkt);font-weight:700;box-shadow:0 1px 0 var(--line),0 12px 30px -18px rgba(0,0,0,.45);max-width:100%}
 .art .fxm{position:absolute;width:13cqw;height:auto}
 .a-rule{padding:22cqw 9cqw 9cqw}
 .a-rule .lb{font:600 2.8cqw/1.5 var(--f-body);letter-spacing:.12em;text-transform:uppercase;color:#C94A00}
-.a-rule .hl{font:400 10cqw/1.08 var(--f-display);letter-spacing:-.015em;margin-top:3cqw}
-.a-rule .cta{position:absolute;left:8.89cqw;bottom:9cqw;border-radius:100px;padding:3.2cqw 6.3cqw;font:500 2.7cqw/1 var(--f-body);letter-spacing:.1cqw;text-transform:uppercase}
+.a-rule .hl{font:700 9.4cqw/1.05 var(--f-mkt);letter-spacing:-.025em;margin-top:3cqw}
+.a-rule .cta{position:absolute;left:8.89cqw;bottom:9cqw;border-radius:100px;padding:3.2cqw 6.3cqw;font:600 2.7cqw/1 var(--f-body);letter-spacing:.1cqw;text-transform:uppercase}
 .lk{position:absolute;z-index:1;left:8.89cqw;top:5.93cqw;display:flex;align-items:center;gap:1.85cqw}
 .lk svg{height:5.74cqw;width:auto;display:block}
 .lk span{font:700 2.96cqw/1 var(--f-body);letter-spacing:.025em;text-transform:uppercase;white-space:nowrap}
@@ -352,27 +354,27 @@ select{font:500 .86rem var(--f-body);padding:8px 10px;border-radius:10px;border:
 .art .accent{background-size:100% max(2px,.05em)}
 .r11{aspect-ratio:1/1}.r45{aspect-ratio:4/5}.r916{aspect-ratio:9/16}.r191{aspect-ratio:1.91/1}
 .a-stat{background:var(--fx-ink);color:var(--fx-white);padding:18cqw 9cqw 9cqw}
-.a-stat .ey{font:500 3.6cqw var(--f-body);letter-spacing:.12em;text-transform:uppercase;color:#A9A7A2}
-.a-stat .n{font-weight:400;font-size:36cqw;line-height:.9;letter-spacing:-.02em;color:var(--fx-white);margin-top:6cqw;display:inline-block}
-.a-stat .t{font-weight:400;font-size:7cqw;line-height:1.15;margin-top:4cqw;max-width:14ch}
+.a-stat .ey{font:600 3.6cqw var(--f-body);letter-spacing:.12em;text-transform:uppercase;color:#A9A7A2}
+.a-stat .n{font-weight:700;font-size:34cqw;line-height:.9;letter-spacing:-.04em;color:var(--fx-white);margin-top:6cqw;display:inline-block}
+.a-stat .t{font-weight:700;font-size:6.6cqw;line-height:1.15;letter-spacing:-.015em;margin-top:4cqw;max-width:14ch}
 .a-stat .fxm{left:9cqw;bottom:8cqw}
-.a-stat .h{position:absolute;right:9cqw;bottom:9.5cqw;font:500 3.4cqw var(--f-body);color:#A9A7A2}
+.a-stat .h{position:absolute;right:9cqw;bottom:9.5cqw;font:400 3.4cqw var(--f-body);color:#A9A7A2}
 .a-quote{background:var(--fx-paper);color:var(--fx-ink);padding:20cqw 9cqw 10cqw}
 .a-quote .qm{width:9cqw;height:13cqw;background:var(--fx-orange);clip-path:polygon(0 0,40% 0,100% 50%,40% 100%,0 100%,60% 50%)}
-.a-quote .q{font-weight:400;font-size:8.6cqw;line-height:1.14;letter-spacing:-.015em;margin-top:7cqw}
-.a-quote .by{font:500 3.6cqw var(--f-body);opacity:.62;margin-top:7cqw}
+.a-quote .q{font-weight:700;font-size:7.8cqw;line-height:1.14;letter-spacing:-.025em;margin-top:7cqw}
+.a-quote .by{font:400 3.6cqw var(--f-body);opacity:.62;margin-top:7cqw}
 .a-quote .fxm{right:9cqw;bottom:9cqw;width:11cqw}
 .a-car{background:var(--fx-orange);color:var(--fx-ink);padding:20cqw 9cqw 10cqw}
 .a-car .ix{font:500 3.6cqw var(--f-mono)}
-.a-car .t{font-weight:400;font-size:13.5cqw;line-height:1;letter-spacing:-.015em;margin-top:16cqw}
-.a-car .s{font:500 4.4cqw/1.35 var(--f-body);margin-top:6cqw;max-width:24ch}
+.a-car .t{font-weight:700;font-size:12.5cqw;line-height:1;letter-spacing:-.035em;margin-top:16cqw}
+.a-car .s{font:400 4.4cqw/1.35 var(--f-body);margin-top:6cqw;max-width:24ch}
 .a-car .sw2{position:absolute;right:9cqw;bottom:9cqw;font:600 4cqw var(--f-body)}
 .a-car .fxm{left:9cqw;bottom:8cqw;width:11cqw}
 .a-story{background:var(--fx-ink);color:var(--fx-white);padding:12cqw 9cqw}
 .a-story .band{position:absolute;top:-5%;bottom:-5%;right:-6cqw;width:30cqw;background:var(--fx-orange);transform:skewX(var(--diag))}
 .a-story .fxm{left:9cqw;top:12cqw;width:15cqw}
-.a-story .t{position:absolute;left:9cqw;right:30cqw;top:44%;font-weight:400;font-size:12.5cqw;line-height:1.05;letter-spacing:-.015em}
-.a-story .cta{position:absolute;left:9cqw;right:9cqw;bottom:14cqw;background:var(--fx-white);color:var(--fx-ink);border-radius:100px;padding:5cqw;text-align:center;font:500 4.2cqw var(--f-body);letter-spacing:.1cqw;text-transform:uppercase}
+.a-story .t{position:absolute;left:9cqw;right:30cqw;top:44%;font-weight:700;font-size:11.5cqw;line-height:1.05;letter-spacing:-.03em}
+.a-story .cta{position:absolute;left:9cqw;right:9cqw;bottom:14cqw;background:var(--fx-white);color:var(--fx-ink);border-radius:100px;padding:5cqw;text-align:center;font:600 4.2cqw var(--f-body);letter-spacing:.1cqw;text-transform:uppercase}
 .post{background:var(--raised);border:1px solid var(--line);border-radius:16px;padding:20px;min-width:0}
 .post-head{display:flex;gap:10px;align-items:center;margin-bottom:12px}
 .post-head svg{width:44px;height:44px;flex:none}
@@ -387,8 +389,8 @@ select{font:500 .86rem var(--f-body);padding:8px 10px;border-radius:10px;border:
 .ad-li .hd span{font-size:.72rem;color:var(--slate)}
 .ad-li .intro{padding:0 16px 12px;font-size:.88rem}
 .ad-li .img{background:var(--fx-ink);color:var(--fx-white);padding:16cqw 8cqw 6cqw;border-radius:0;box-shadow:none}
-.ad-li .img .t{font-weight:400;font-size:7.4cqw;line-height:1.05;letter-spacing:-.015em;max-width:12ch}
-.ad-li .img .s{font:500 2.6cqw var(--f-body);color:#B5B3AE;margin-top:3cqw}
+.ad-li .img .t{font-weight:700;font-size:6.8cqw;line-height:1.05;letter-spacing:-.03em;max-width:12ch}
+.ad-li .img .s{font:400 2.6cqw var(--f-body);color:#B5B3AE;margin-top:3cqw}
 .ad-li .img .band{position:absolute;top:-10%;bottom:-10%;right:14cqw;width:9cqw;background:var(--fx-orange);transform:skewX(var(--diag))}
 .ad-li .img .fxm{right:4.5cqw;bottom:5cqw;width:7cqw}
 .ad-li .ft{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;background:var(--sunk)}
@@ -515,7 +517,7 @@ pre.prompt{background:var(--sunk);border:1px solid var(--line);border-radius:16p
   <div class="wrap">
     <div class="home-hero">
       <div>
-        <p class="eyebrow">Fastex Media · Brand guidelines v1.1</p>
+        <p class="eyebrow">Fastex Media · Brand guidelines v1.2</p>
         <h1>One brand, built to <span class="accent">book meetings</span>.</h1>
         <p class="lede">The logo, the way we sound and the way we market. Use this kit so every post, ad, email and deck looks and reads like Fastex Media.</p>
         <div class="ctas"><a class="btn btn-ink" href="#logo-files">Get the logo</a><a class="btn btn-ghost" href="#voice">Read the voice guide</a></div>
@@ -701,7 +703,7 @@ pre.prompt{background:var(--sunk);border:1px solid var(--line);border-radius:16p
             <li>Keep everything else at least 40 px away from the lockup.</li>
             <li>Never smaller than 48 px tall on a 1080 px canvas.</li>
             <li>Don't stretch it, recolour the chevron, or put it on a busy photo without a solid or blurred backing.</li>
-            <li><span><b>Type on posts and ads:</b> headlines in Newsreader 400, labels in Inter 600 uppercase, CTA in a black pill button.</span></li>
+            <li><span><b>Type on posts and ads:</b> headlines in Space Grotesk 700, body in Inter 400, labels in Inter 600 uppercase, CTA in a black pill button.</span></li>
           </ul>
         </div>
       </div>
@@ -835,7 +837,7 @@ pre.prompt{background:var(--sunk);border:1px solid var(--line);border-radius:16p
     </div>
     <div class="subp" data-sub="type" hidden>
       <div class="block">
-        <div class="bh"><h3>Typefaces</h3><p><b style="color:var(--ink);font-weight:600">Newsreader</b> for headlines and <b style="color:var(--ink);font-weight:600">Inter</b> for body, labels and buttons. Both free Google Fonts, the same pair used on fastexmedia.com.</p></div>
+        <div class="bh"><h3>Typefaces</h3><p><b style="color:var(--ink);font-weight:600">Newsreader</b> for headlines and <b style="color:var(--ink);font-weight:600">Inter</b> for body, labels and buttons. Both free Google Fonts, the same pair used on fastexmedia.com.</p><p style="margin-top:12px">Social posts and ads use their own pair: <b style="color:var(--ink);font-weight:600">Space Grotesk 700</b> + Inter. <a href="#marketing-social">See Marketing → Social media →</a></p></div>
         <div class="bc">
           <p style="font:400 clamp(2.2rem,4.6vw,3.6rem)/1.08 var(--f-display);letter-spacing:-.015em">Your brand. Your <span class="accent">next chapter</span>.</p>
           <p class="note" style="margin-top:10px">Sample line from the fastexmedia.com homepage: Newsreader 400, sentence case, with an orange underline on the key words.</p>
@@ -1008,7 +1010,7 @@ pre.prompt{background:var(--sunk);border:1px solid var(--line);border-radius:16p
             <li><label><input type="checkbox" id="ck2">Is every number sourced and described as an average?</label></li>
             <li><label><input type="checkbox" id="ck3">Does it use the official logo file, with clear space around it?</label></li>
             <li><label><input type="checkbox" id="ck4">Is orange under 10% of the layout, with no white-on-orange text?</label></li>
-            <li><label><input type="checkbox" id="ck5">Is it set in Newsreader and Inter only, with regular-weight sentence-case headlines?</label></li>
+            <li><label><input type="checkbox" id="ck5">Right fonts for the job? Posts and ads: Space Grotesk 700 + Inter. Website, decks and documents: Newsreader + Inter. Sentence-case headlines either way.</label></li>
             <li><label><input type="checkbox" id="ck6">Is it free of the avoid list ("guaranteed", "viral", "!!!")?</label></li>
             <li><label><input type="checkbox" id="ck7">Is client approval in writing, if a client is named?</label></li>
             <li><label><input type="checkbox" id="ck8">Is there one CTA that matches the CTA library?</label></li>
@@ -1020,11 +1022,35 @@ pre.prompt{background:var(--sunk);border:1px solid var(--line);border-radius:16p
 
     <div class="subp" data-sub="social" hidden>
       <div class="block">
-        <div class="bh"><h3>Logo and type on posts</h3><p>Cropped mark, top-left, 62 px tall on 1080 × 1350. Headlines in Newsreader 400, labels in Inter 600 uppercase, CTA in a black pill.</p><p style="margin-top:12px"><a href="#logo-usage">Full rule in Logo → Usage rules →</a></p><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:16px"><button class="chip" type="button" data-crop="FX-mark-cropped-for-light-bg.png">Light bg · PNG</button><button class="chip" type="button" data-crop="FX-mark-cropped-for-light-bg.svg">Light bg · SVG</button><button class="chip" type="button" data-crop="FX-mark-cropped-for-dark-bg.png">Dark bg · PNG</button><button class="chip" type="button" data-crop="FX-mark-cropped-for-dark-bg.svg">Dark bg · SVG</button></div></div>
+        <div class="bh"><h3>Logo and type on posts</h3><p>Cropped mark, top-left, 62 px tall on 1080 × 1350. Headlines in Space Grotesk 700, body in Inter 400, labels and CTA in Inter 600 uppercase, CTA in a black pill.</p><p style="margin-top:12px"><a href="#logo-usage">Full rule in Logo → Usage rules →</a></p><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:16px"><button class="chip" type="button" data-crop="FX-mark-cropped-for-light-bg.png">Light bg · PNG</button><button class="chip" type="button" data-crop="FX-mark-cropped-for-light-bg.svg">Light bg · SVG</button><button class="chip" type="button" data-crop="FX-mark-cropped-for-dark-bg.png">Dark bg · PNG</button><button class="chip" type="button" data-crop="FX-mark-cropped-for-dark-bg.svg">Dark bg · SVG</button></div></div>
         <div class="bc">
           <div class="grid g2" style="max-width:640px">
             <figure class="mock"><div class="art r45 a-rule" style="background:#FBFAF8;color:#0D0D0D"><div class="lk" style="color:#0D0D0D"><svg viewBox="0 0 338 306" aria-hidden="true"><use href="#fx"/></svg><span>Fastex Media</span></div><p class="lb">Light background</p><p class="hl">Your sales calendar, <span class="accent">full</span>.</p><span class="cta" style="background:#0D0D0D;color:#FBFAF8">Book a call</span></div><figcaption><b>Light · 1080 × 1350</b>Ink F, orange chevron, ink X. Mark 62 px tall.</figcaption></figure>
             <figure class="mock"><div class="art r45 a-rule" style="background:#0D0D0D;color:#FFFFFF"><div class="lk" style="color:#FFFFFF"><svg viewBox="0 0 338 306" aria-hidden="true"><use href="#fx"/></svg><span>Fastex Media</span></div><p class="lb" style="color:#FF6600">Dark background</p><p class="hl">Your sales calendar, <span class="accent">full</span>.</p><span class="cta" style="background:#FBFAF8;color:#0D0D0D">Book a call</span></div><figcaption><b>Dark · 1080 × 1350</b>White F, orange chevron, white X. Mark 62 px tall.</figcaption></figure>
+          </div>
+        </div>
+      </div>
+      <div class="block">
+        <div class="bh"><h3>Marketing typography</h3><p>Social posts, ads, carousels, stories and banners use <b style="color:var(--ink);font-weight:600">Space Grotesk Bold 700</b> for headlines and <b style="color:var(--ink);font-weight:600">Inter</b> Regular 400 and SemiBold 600 for everything else. Both are free Google Fonts, licensed for commercial use.</p><p style="margin-top:12px">Marketing creatives only. The website, this kit, decks and proposals stay in Newsreader + Inter.</p></div>
+        <div class="bc">
+          <div class="grid g2">
+            <div class="spec"><p class="eyebrow">Headlines · Space Grotesk 700</p><p class="big mk-sg">Aa 3X</p><p class="alpha mk-sg" style="letter-spacing:0">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz 0123456789 ₹$%★</p><p class="muted small">Bold 700 only. Headlines, stat numbers and carousel titles. Sentence case, tight tracking, 1 to 3 key words underlined in orange.</p><a class="mono" href="https://fonts.google.com/specimen/Space+Grotesk" target="_blank" rel="noopener">fonts.google.com/specimen/Space+Grotesk ↗</a></div>
+            <div class="spec"><p class="eyebrow">Body · Inter 400 and 600</p><p class="big" style="font-family:var(--f-body);font-weight:400;font-size:clamp(3rem,7vw,4.4rem)">Aa <span style="font-weight:600">Aa</span></p><p style="font-size:1rem">Regular 400 for supporting lines and captions on the creative. SemiBold 600 for eyebrows, labels, handles and CTA buttons.</p><p class="muted small">No other weights on marketing creatives. The FASTEX MEDIA wordmark in the lockup stays Inter 700 as part of the logo.</p><a class="mono" href="https://fonts.google.com/specimen/Inter" target="_blank" rel="noopener">fonts.google.com/specimen/Inter ↗</a></div>
+          </div>
+          <div class="tbl-wrap" style="margin-top:16px"><table>
+            <thead><tr><th>Role</th><th>Font</th><th>Weight</th><th>Size on 1080 × 1350</th><th>Line height</th><th>Tracking</th><th>Case</th></tr></thead>
+            <tbody>
+              <tr><td><span class="muted small">Headline</span><div style="margin-top:6px"><span class="mk-sg" style="font-size:1.9rem;line-height:1.05;white-space:nowrap">Your sales calendar, full.</span></div></td><td>Space Grotesk</td><td>700</td><td style="white-space:nowrap">88–108 px</td><td>1.05</td><td>−0.025em</td><td>Sentence</td></tr>
+              <tr><td><span class="muted small">Stat number</span><div style="margin-top:6px"><span class="mk-sg" style="font-size:2.6rem;line-height:1;letter-spacing:-.04em">60%</span></div></td><td>Space Grotesk</td><td>700</td><td style="white-space:nowrap">280–380 px</td><td>0.9</td><td>−0.04em</td><td>—</td></tr>
+              <tr><td><span class="muted small">Subhead</span><div style="margin-top:6px"><span class="mk-sg" style="font-size:1.3rem;line-height:1.15;letter-spacing:-.015em">lower cost per lead</span></div></td><td>Space Grotesk</td><td>700</td><td style="white-space:nowrap">56–72 px</td><td>1.15</td><td>−0.015em</td><td>Sentence</td></tr>
+              <tr><td><span class="muted small">Body line</span><div style="margin-top:6px"><span style="font:400 1rem/1.4 var(--f-body)">How we book qualified B2B meetings.</span></div></td><td>Inter</td><td>400</td><td style="white-space:nowrap">36–48 px</td><td>1.35</td><td>0</td><td>Sentence</td></tr>
+              <tr><td><span class="muted small">Label / eyebrow</span><div style="margin-top:6px"><span style="font:600 .8rem var(--f-body);letter-spacing:.12em;text-transform:uppercase;color:var(--ember)">Client result</span></div></td><td>Inter</td><td>600</td><td style="white-space:nowrap">28–38 px</td><td>1.5</td><td>0.12em</td><td>UPPERCASE</td></tr>
+              <tr><td><span class="muted small">CTA button</span><div style="margin-top:6px"><span class="btn btn-ink btn-sm" style="font-weight:600">Book a call</span></div></td><td>Inter</td><td>600</td><td style="white-space:nowrap">28–32 px</td><td>1</td><td>1 px</td><td>UPPERCASE</td></tr>
+            </tbody>
+          </table></div>
+          <div class="dd" style="margin-top:16px">
+            <div class="do"><p class="dd-h">Do</p><ul><li>One Space Grotesk headline per creative, 3 to 9 words.</li><li>Keep body text on the creative to one or two lines of Inter 400.</li><li>Use the same pair in Canva, Figma and video titles. Both fonts are built into Canva.</li></ul></div>
+            <div class="dont"><p class="dd-h">Don't</p><ul><li>Use Space Grotesk on the website, in this kit, in decks or in proposals.</li><li>Use Space Grotesk for body text or set headlines in all caps.</li><li>Mix Newsreader and Space Grotesk on the same creative.</li></ul></div>
           </div>
         </div>
       </div>
@@ -1096,17 +1122,24 @@ pre.prompt{background:var(--sunk);border:1px solid var(--line);border-radius:16p
         <div class="bc grid g3">
           <div class="plain"><h4>One message</h4><p>Each ad makes one promise. If you need "and", make it two ads.</p></div>
           <div class="plain"><h4>Proof in the frame</h4><p>A number, an industry or a method should be visible without reading the caption.</p></div>
-          <div class="plain"><h4>Brand in the first second</h4><p>Ink + orange + Newsreader, with the lockup top-left at the social and ads size. For video, show the mark within 2 seconds and at the end.</p></div>
+          <div class="plain"><h4>Brand in the first second</h4><p>Ink + orange + Space Grotesk 700, with the lockup top-left at the social and ads size. For video, show the mark within 2 seconds and at the end.</p></div>
         </div>
       </div>
       <div class="block">
-        <div class="bh"><h3>Logo and type on ads</h3><p>Cropped mark, top-left, 62 px tall on 1080 × 1350. Headlines in Newsreader 400, labels in Inter 600 uppercase, CTA in a black pill.</p><p style="margin-top:12px"><a href="#logo-usage">Full rule in Logo → Usage rules →</a></p><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:16px"><button class="chip" type="button" data-crop="FX-mark-cropped-for-light-bg.png">Light bg · PNG</button><button class="chip" type="button" data-crop="FX-mark-cropped-for-light-bg.svg">Light bg · SVG</button><button class="chip" type="button" data-crop="FX-mark-cropped-for-dark-bg.png">Dark bg · PNG</button><button class="chip" type="button" data-crop="FX-mark-cropped-for-dark-bg.svg">Dark bg · SVG</button></div></div>
+        <div class="bh"><h3>Logo and type on ads</h3><p>Cropped mark, top-left, 62 px tall on 1080 × 1350. Headlines in Space Grotesk 700, body in Inter 400, labels and CTA in Inter 600 uppercase, CTA in a black pill.</p><p style="margin-top:12px"><a href="#logo-usage">Full rule in Logo → Usage rules →</a></p><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:16px"><button class="chip" type="button" data-crop="FX-mark-cropped-for-light-bg.png">Light bg · PNG</button><button class="chip" type="button" data-crop="FX-mark-cropped-for-light-bg.svg">Light bg · SVG</button><button class="chip" type="button" data-crop="FX-mark-cropped-for-dark-bg.png">Dark bg · PNG</button><button class="chip" type="button" data-crop="FX-mark-cropped-for-dark-bg.svg">Dark bg · SVG</button></div></div>
         <div class="bc">
           <div class="grid g2" style="max-width:640px">
             <figure class="mock"><div class="art r45 a-rule" style="background:#FBFAF8;color:#0D0D0D"><div class="lk" style="color:#0D0D0D"><svg viewBox="0 0 338 306" aria-hidden="true"><use href="#fx"/></svg><span>Fastex Media</span></div><p class="lb">Light background</p><p class="hl">Your sales calendar, <span class="accent">full</span>.</p><span class="cta" style="background:#0D0D0D;color:#FBFAF8">Book a call</span></div><figcaption><b>Light · 1080 × 1350</b>Ink F, orange chevron, ink X. Mark 62 px tall.</figcaption></figure>
             <figure class="mock"><div class="art r45 a-rule" style="background:#0D0D0D;color:#FFFFFF"><div class="lk" style="color:#FFFFFF"><svg viewBox="0 0 338 306" aria-hidden="true"><use href="#fx"/></svg><span>Fastex Media</span></div><p class="lb" style="color:#FF6600">Dark background</p><p class="hl">Your sales calendar, <span class="accent">full</span>.</p><span class="cta" style="background:#FBFAF8;color:#0D0D0D">Book a call</span></div><figcaption><b>Dark · 1080 × 1350</b>White F, orange chevron, white X. Mark 62 px tall.</figcaption></figure>
           </div>
         </div>
+      </div>
+      <div class="block">
+        <div class="bh"><h3>Marketing typography</h3><p>Ads use the marketing pair: Space Grotesk Bold 700 for the headline, Inter 400 for supporting lines, Inter 600 for labels and CTAs.</p><p style="margin-top:12px"><a href="#marketing-social">Full type scale in Social media →</a></p></div>
+        <div class="bc"><div class="grid g2">
+          <div class="spec"><p class="eyebrow">Headline · Space Grotesk 700</p><p class="mk-sg" style="font-size:clamp(1.8rem,3.4vw,2.6rem);line-height:1.05">Your sales calendar, <span class="accent">full</span>.</p><p class="muted small">88–108 px on 1080 × 1350 · 1.05 · −0.025em · sentence case</p></div>
+          <div class="spec"><p class="eyebrow">Body + CTA · Inter 400 / 600</p><p style="font-size:1.05rem">Qualified B2B meetings, every week.</p><div><span class="btn btn-ink btn-sm" style="font-weight:600">Book a Free Strategy Call</span></div><p class="muted small">Body 36–48 px · labels and CTA 28–32 px uppercase</p></div>
+        </div></div>
       </div>
       <div class="block">
         <div class="bh"><h3>Mock-ups</h3><p>LinkedIn sponsored post and a Google search ad, with the copy formula behind them.</p></div>
@@ -1177,6 +1210,7 @@ pre.prompt{background:var(--sunk);border:1px solid var(--line);border-radius:16p
       <div class="block">
         <div class="bh"><h3>Changelog</h3><p>What changed in each version of the kit.</p></div>
         <div class="bc files">
+          <div class="file"><div><b>v1.2 · 13 Dec 2026</b><small>Marketing typography added: Space Grotesk Bold 700 headlines with Inter 400 and 600 on social posts and ads. All post and ad mock-ups updated. The website, this kit, decks and proposals stay in Newsreader + Inter. Light theme is now the default.</small></div></div>
           <div class="file"><div><b>v1.1 · 18 Nov 2026</b><small>Type sizes re-measured from fastexmedia.com at 1440 px so the kit renders exactly like the website (display 108 px, section titles 51.84 px, card titles 25.5 px, lead 21.6 px). Typography aligned with fastexmedia.com: Newsreader + Inter replace Outfit + Inter. Proof point updated to 20+ brands served. Logo size rule for social posts and ads added (cropped mark, 62px on 4:5).</small></div></div>
           <div class="file"><div><b>v1.0 · 4 Oct 2026</b><small>First release: foundation, logo, voice and tone, design, marketing, social, ads and downloads.</small></div></div>
         </div>
@@ -1199,7 +1233,7 @@ pre.prompt{background:var(--sunk);border:1px solid var(--line);border-radius:16p
 <footer class="site-footer">
   <div class="wrap">
     <div class="ft-grid">
-      <div><a class="ft-logo" href="#overview" id="ftLogo" aria-label="Fastex Media brand kit home"></a><p>Brand guidelines v1.1, updated 18 Nov 2026. Owned by Fastex Media marketing.</p></div>
+      <div><a class="ft-logo" href="#overview" id="ftLogo" aria-label="Fastex Media brand kit home"></a><p>Brand guidelines v1.2, updated 13 Dec 2026. Owned by Fastex Media marketing.</p></div>
       <div><p class="ft-h">Guidelines</p><ul><li><a href="#logo">Logo</a></li><li><a href="#voice-voice">Brand voice</a></li><li><a href="#voice-tone">Marketing tone</a></li><li><a href="#design">Design</a></li><li><a href="#marketing-social">Social media</a></li><li><a href="#marketing-ads">Ads</a></li></ul></div>
       <div><p class="ft-h">Contact</p><ul><li><span>hello@fastexmedia.com</span></li><li><span>+91 93286 80929</span></li><li><span class="muted">The Junomoneta Tower, Surat, Gujarat</span></li><li><a href="https://www.fastexmedia.com" target="_blank" rel="noopener">fastexmedia.com ↗</a></li></ul></div>
     </div>
@@ -1363,13 +1397,16 @@ const sizeSel=$$('[data-size]');
 sizeSel.forEach(s=>s.addEventListener('change',()=>sizeSel.forEach(o=>o.value=s.value)));
 const pngSize=()=>+sizeSel[0].value;
 
-const TOKENS_CSS=`/* Fastex Media brand tokens v1.1 · 18 Nov 2026 */
+const TOKENS_CSS=`/* Fastex Media brand tokens v1.2 · 13 Dec 2026 */
 :root{
   /* Fonts */
   --font-serif:"Newsreader","Newsreader Fallback",Georgia,"Times New Roman",serif;
   --font-sans:"Inter","Inter Fallback",system-ui,-apple-system,sans-serif;
   --font-display:var(--font-serif);
   --font-body:var(--font-sans);
+  /* Marketing creatives only: social posts and ads */
+  --font-marketing-display:"Space Grotesk",system-ui,-apple-system,sans-serif; /* 700 */
+  --font-marketing-body:var(--font-sans); /* 400 body, 600 labels and CTA */
 
   /* Colours */
   --fx-orange:#FF6600;
@@ -1399,7 +1436,7 @@ const TOKENS_CSS=`/* Fastex Media brand tokens v1.1 · 18 Nov 2026 */
   --fx-diagonal:33.69deg; /* skewX angle of the Fastex cut (2:3) */
 }
 `;
-const TOKENS_JSON=JSON.stringify({font:{display:'Newsreader',body:'Inter'},weight:{display:400,body:400,label:600,button:500},letterSpacing:{display:'-0.015em',eyebrow:'0.12em',button:'1px'},color:{orange:'#FF6600',orangeLabel:'#C94A00',ink:'#0D0D0D',paper:'#FBFAF8',muted:'#63636B'}},null,2);
+const TOKENS_JSON=JSON.stringify({font:{display:'Newsreader',body:'Inter',marketing:{display:'Space Grotesk',displayWeight:700,body:'Inter',bodyWeights:[400,600],use:'Social posts and ads only'}},weight:{display:400,body:400,label:600,button:500},letterSpacing:{display:'-0.015em',eyebrow:'0.12em',button:'1px'},color:{orange:'#FF6600',orangeLabel:'#C94A00',ink:'#0D0D0D',paper:'#FBFAF8',muted:'#63636B'}},null,2);
 const PROMPT=$('#promptText').textContent;
 const RULES=$('#rulesText').textContent;
 
@@ -1439,7 +1476,7 @@ async function zipAll(btn){
     z.file('Brand-Design-Rules-Variable-Template.md', RULES);
     for(const k of Object.keys(BRAND_ASSETS.docs||{})) z.file('docs/'+k, BRAND_ASSETS.docs[k], {base64:true});
     for(const k of Object.keys(BRAND_ASSETS.cropped||{})) z.file('cropped-social/'+k, BRAND_ASSETS.cropped[k], k.endsWith('.png')?{base64:true}:{});
-    z.file('README.txt', 'Fastex Media brand kit v1.1 (18 Nov 2026)\n\nsvg/  vector logos (use these whenever possible)\npng/  raster logos at '+size+' px\noriginal/  artwork as supplied\ncropped-social/  FX mark for social posts and ads (62 px tall on 1080 x 1350)\ntokens/  colours and fonts for developers\n\nFonts: Newsreader (headlines) and Inter (body), free at fonts.google.com\nQuestions: hello@fastexmedia.com\n');
+    z.file('README.txt', 'Fastex Media brand kit v1.2 (13 Dec 2026)\n\nsvg/  vector logos (use these whenever possible)\npng/  raster logos at '+size+' px\noriginal/  artwork as supplied\ncropped-social/  FX mark for social posts and ads (62 px tall on 1080 x 1350)\ntokens/  colours and fonts for developers\n\nFonts: Newsreader (headlines) and Inter (body), free at fonts.google.com\nSocial posts and ads: Space Grotesk 700 (headlines) and Inter 400/600\nQuestions: hello@fastexmedia.com\n');
     const blob=await z.generateAsync({type:'blob'});
     await saveFile('fastex-media-brand-kit.zip', blob, 'application/zip');
   }catch(e){ toast('Couldn\'t build the ZIP. Download files one by one in Resources.'); }
